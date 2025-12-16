@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Sidebar from "@/components/Sidebar";
+import TodoList from "@/components/TodoList";
 
 export default function Home() {
   return (
@@ -10,8 +12,11 @@ export default function Home() {
           gap: "10px",
         }}
       >
-        <div style={{ backgroundColor: "red", minWidth: "200px" }}>Sidebar</div>
-        <div
+        {/* <div style={{ backgroundColor: "red", minWidth: "200px" }}>
+
+        </div> */}
+        <Sidebar />
+        {/* <div
           style={{
             flex: 1,
             backgroundColor: "blue",
@@ -19,7 +24,8 @@ export default function Home() {
           }}
         >
           Todo List
-        </div>
+        </div> */}
+        <TodoList />
       </main>
     </div>
   );
